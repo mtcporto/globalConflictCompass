@@ -72,7 +72,7 @@
     "@tailwindcss/postcss": "^4.1.0"
   },
   "overrides": {
-    "@grpc/grpc-js": "^1.14.5",
+    "@grpc/grpc-js": "^1.14.7",
     "postcss-selector-parser": "^7.1.6",
     "braces": "$braces",
     "domutils": "^4.1.0",
