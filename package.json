@@ -74,7 +74,9 @@
   "overrides": {
     "@grpc/grpc-js": "^1.14.5",
     "postcss-selector-parser": "^7.1.6",
-    "braces": "$braces"
+    "braces": "$braces",
+    "domutils": "^4.1.0",
+    "htmlparser2": "^12.0.0"
   },
   "allowScripts": {
     "@firebase/util@1.12.1": true,
